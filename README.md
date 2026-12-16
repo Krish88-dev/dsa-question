@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Krish88-dev/dsa-question/tree/master/0242-valid-anagram) |
 | [0940-distinct-subsequences-ii](https://github.com/Krish88-dev/dsa-question/tree/master/0940-distinct-subsequences-ii) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Krish88-dev/dsa-question/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/Krish88-dev/dsa-question/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/Krish88-dev/dsa-question/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Krish88-dev/dsa-question/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Krish88-dev/dsa-question/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
